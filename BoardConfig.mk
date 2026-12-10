@@ -66,3 +66,6 @@ TARGET_SCREEN_DENSITY := 320
 
 # Include TWRP Soong config
 include vendor/twrp/config/BoardConfigSoong.mk
+
+# Define kernel image name for prebuilt kernel
+BOARD_KERNEL_IMAGE_NAME := Image
